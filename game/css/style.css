@@ -1,0 +1,54 @@
+/* EMBERFALL page chrome: centers the canvas on a dark page. The game
+   itself is drawn on the canvas; this file only frames it. */
+* { box-sizing: border-box; }
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #070b1a;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  color: #dfe9ff;
+}
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+}
+
+canvas {
+  display: block;
+  width: min(960px, 96vw);
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 0 2px rgba(125, 227, 255, 0.25), 0 18px 60px rgba(0, 0, 0, 0.6);
+  background: #0b1030;
+  cursor: crosshair;
+}
+
+.help {
+  margin: 0;
+  font-size: 14px;
+  color: #9fb4d8;
+  text-align: center;
+}
+
+.help kbd {
+  background: #1b2a52;
+  border: 1px solid #3a4f7d;
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  padding: 1px 6px;
+  font-family: inherit;
+  color: #ffe9b0;
+}
